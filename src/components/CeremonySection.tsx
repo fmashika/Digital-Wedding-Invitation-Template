@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { Calendar, Clock, MapPin, Shirt } from 'lucide-react';
 import { ScrollReveal } from './ScrollReveal';
+import { TucsonWeatherForecast } from './TucsonWeatherForecast';
 import { WeddingCardArtwork } from './WeddingCardArtwork';
 
 const VenueMap = lazy(() =>
@@ -101,6 +102,8 @@ export function CeremonySection() {
               </button>
             </div>
           </div>
+
+          <TucsonWeatherForecast />
         </ScrollReveal>
 
         <ScrollReveal direction="right" delay={0.08} distance={44} blur={10} className="lg:col-span-7 space-y-10">

@@ -3,6 +3,7 @@ import { ArrowRight, Menu, QrCode, X } from 'lucide-react';
 import { BackgroundAudioToggle } from './components/BackgroundAudioToggle';
 import { CeremonySection } from './components/CeremonySection';
 import { CountdownSection } from './components/CountdownSection';
+import { GettingThereSection } from './components/GettingThereSection';
 import { InvitationEnvelopeOpening } from './components/InvitationEnvelopeOpening';
 import { ResilientImage } from './components/ResilientImage';
 import { ReturnToTopRings } from './components/ReturnToTopRings';
@@ -242,13 +243,19 @@ export default function App() {
 
           <nav
             aria-label="Primary navigation"
-            className="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-[#53667A]"
+            className="hidden md:flex items-center gap-3.5 lg:gap-6 text-sm font-medium text-[#53667A]"
           >
             <a
               href="#ceremony"
               className="hover:text-[#1A2B3C] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
             >
               Ceremony
+            </a>
+            <a
+              href="#getting-there"
+              className="hover:text-[#1A2B3C] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            >
+              Getting There
             </a>
             <a
               href="#timetable"
@@ -309,6 +316,7 @@ export default function App() {
           >
             {[
               { href: '#ceremony', label: 'Ceremony Details' },
+              { href: '#getting-there', label: 'Getting There & Parking' },
               { href: '#timetable', label: 'Wedding Timetable' },
               { href: '#gallery', label: 'Photo Gallery' },
               { href: '#registry', label: 'Gift Registry & Payment' },
@@ -416,6 +424,8 @@ export default function App() {
 
         <CeremonySection />
 
+        <GettingThereSection />
+
         <TimetableSection />
 
         <Suspense
@@ -498,6 +508,9 @@ export default function App() {
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#53667A]">
               <a href="#ceremony" className="hover:text-[#1A2B3C]">
                 Ceremony
+              </a>
+              <a href="#getting-there" className="hover:text-[#1A2B3C]">
+                Getting There
               </a>
               <a href="#timetable" className="hover:text-[#1A2B3C]">
                 Timetable
