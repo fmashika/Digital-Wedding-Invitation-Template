@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, SlidersHorizontal, X } from 'lucide-react';
+import { GallerySlideshow } from './GallerySlideshow';
 import { ResilientImage } from './ResilientImage';
 import { ScrollReveal } from './ScrollReveal';
 
@@ -213,6 +214,15 @@ export function GallerySection() {
               })}
             </div>
           </div>
+        </ScrollReveal>
+
+        <ScrollReveal direction="up" delay={0.08} distance={28} blur={6}>
+          <GallerySlideshow
+            photos={visiblePhotos}
+            filterCssClass={activeFilterPreset.cssClass}
+            isModalOpen={selectedIndex !== null}
+            onOpenPhoto={(index) => setSelectedIndex(index)}
+          />
         </ScrollReveal>
 
         <div className="mt-7 grid grid-cols-1 md:grid-cols-12 gap-5">
